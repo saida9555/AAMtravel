@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AAM Travel | Curated Escapes &amp; Stays</title>
+  <title>AAM Voyages | Curated Escapes &amp; Stays</title>
   <style>
     :root {
       --primary: #0f172a;
@@ -26,6 +26,7 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
+
     }
 
     /* Navigation */
@@ -62,14 +63,15 @@
       color: #fff;
     }
 
-    /* Hero Section */
+        /* Hero Section */
     .hero {
-      background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.72)),
-                  url("https://unsplash.com") center/cover;
+      background: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.45)),
+                  url("Anna-Maria_Sandbar_Restaurant_SJHP9JbY84-NHbp-Vl_uDPt18q0ABlZBh_rgb_l-scaled.jpg") center/cover no-repeat;
       color: #fff;
       text-align: center;
       padding: 5.5rem 5%;
     }
+
 
     .hero h1 {
       font-size: 2.75rem;
@@ -243,11 +245,9 @@
 <body>
 
   <header>
-    <div class="logo">AAM <span>Travel</span></div>
+    <div class="logo">AAM <span>Voyages</span></div>
     <nav>
       <a href="#destinations">Destinations</a>
-      <a href="#deals">Expedia Deals</a>
-      <a href="#disclosure">Partner Disclosure</a>
     </nav>
   </header>
 
@@ -256,17 +256,8 @@
     <p>Compare stays, flights, and vacation packages powered by our Expedia partner network.</p>
 
     <!-- Search form passes destination directly to Expedia search (replace affiliate parameters) -->
-    <form class="search-box" action="https://expedia.com" method="GET" target="_blank" rel="noopener">
-      <input type="text" name="destination" placeholder="Where are you going? (e.g., Tokyo, Paris, Cancun)" required />
-      <select name="adults">
-        <option value="2">2 Travelers, 1 Room</option>
-        <option value="1">1 Traveler, 1 Room</option>
-        <option value="4">4 Travelers, 2 Rooms</option>
-      </select>
-      <!-- Replace YOUR_AFFILIATE_ID with your Expedia Partner/Creator tracking ID -->
-      <input type="hidden" name="affcid" value="YOUR_AFFILIATE_ID" />
-      <button type="submit" class="btn-primary">Search Expedia</button>
-    </form>
+      <p><div class="eg-widget" data-widget="search" data-program="us-expedia" data-lobs="stays,flights" data-network="pz" data-camref="1011l5s26Q" data-pubref=""></div>
+<script class="eg-widgets-script" src="https://creator.expediagroup.com/products/widgets/assets/eg-widgets.js"></script></p>
   </section>
 
   <main class="container" id="destinations">
@@ -276,51 +267,49 @@
     <div class="grid">
       <!-- Destination Card 1 -->
       <article class="card">
-        <img src="https://unsplash.com" alt="Overwater bungalows in the Maldives" />
+        <img src=VakkaruMaldives.jpg alt="Maldives Overwater Stay" />
         <div class="card-body">
           <span class="tag">Island Escape</span>
           <h3>Maldives Overwater Stays</h3>
           <p>Explore boutique island resorts, speedboat transfers, and all-inclusive packages.</p>
           <!-- Replace href with your generated Expedia Partner deep link -->
-          <a href="https://expedia.com?destination=Maldives&affcid=YOUR_AFFILIATE_ID" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
+          <a href="https://expedia.com?destination=Maldives&affcid=1101l413046" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
         </div>
       </article>
 
       <!-- Destination Card 2 -->
       <article class="card">
-        <img src="https://unsplash.com" alt="Tokyo skyline at night" />
+        <img src=1mi4l424x99l3ds4lC54C.avif alt="Tokyo skyline at night" />
         <div class="card-body">
           <span class="tag">City Break</span>
           <h3>Tokyo Boutique Hotels</h3>
           <p>Stay near Shibuya and Shinjuku transit hubs with top-rated city views and local dining.</p>
-          <a href="https://expedia.com?destination=Tokyo&affcid=YOUR_AFFILIATE_ID" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
+          <a href="https://expedia.com?destination=Tokyo&affcid=1101l413046" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
         </div>
       </article>
 
       <!-- Destination Card 3 -->
       <article class="card">
-        <img src="https://unsplash.com" alt="Eiffel Tower in Paris" />
+        <img src= france-eiffel-tower-paris.jpg alt="Eiffel Tower in Paris" />
         <div class="card-body">
           <span class="tag">European Classic</span>
           <h3>Paris &amp; Riviera Packages</h3>
           <p>Bundle flights and central Parisian hotels to save on spring and autumn getaways.</p>
-          <a href="https://expedia.com?destination=Paris&affcid=YOUR_AFFILIATE_ID" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
+          <a href="https://expedia.com?destination=Paris&affcid=1101l413046" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
         </div>
       </article>
+
+
+        </div>
     </div>
 
-    <!-- Official Expedia Embed Widget Area -->
-    <section class="widget-banner" id="deals">
-      <h3>Expedia Live Deal Widget</h3>
-      <p>Paste your official Expedia Partner Solutions / Creator Program HTML embed snippet inside this container to display live hotel rates and interactive search widgets.</p>
-    </section>
   </main>
 
   <footer id="disclosure">
     <div class="disclosure">
-      <strong>Affiliate Disclosure:</strong> Wanderly Travel participates in the Expedia Affiliate / Creator Program. When you click links or book travel through Expedia on this site, we may earn an affiliate commission at no extra cost to you.
+      <strong>Affiliate Disclosure:</strong> AAM Voyages participates in the Expedia Affiliate / Creator Program. When you click links or book travel through Expedia on this site, we may earn an affiliate commission at no extra cost to you.
     </div>
-    <p>&copy; 2026 AAM Travel. All rights reserved.</p>
+    <p>&copy; 2026 AAM Voyage. All rights reserved.</p>
   </footer>
 
 </body>
