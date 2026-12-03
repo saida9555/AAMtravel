@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AAM Travel | Curated Escapes &amp; Stays</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #eab308;
+      --accent-hover: #ca8a04;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.72)),
+                  url("https://unsplash.com") center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 5.5rem 5%;
+    }
+
+    .hero h1 {
+      font-size: 2.75rem;
+      max-width: 720px;
+      margin: 0 auto 1rem;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      max-width: 580px;
+      margin: 0 auto 2rem;
+    }
+
+    /* Search Widget Box */
+    .search-box {
+      background: #fff;
+      color: var(--text);
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 1.25rem;
+      border-radius: 12px;
+      display: grid;
+      grid-template-columns: 2fr 1.5fr 1fr;
+      gap: 0.75rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .search-box input,
+    .search-box select {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      padding: 0.85rem 1.25rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+      transition: background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Destinations Grid */
+    .container {
+      max-width: 1140px;
+      margin: 4rem auto;
+      padding: 0 5%;
+    }
+
+    .section-title {
+      font-size: 1.85rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      align-self: flex-start;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    /* Expedia Widget Placeholder */
+    .widget-banner {
+      background: #e2e8f0;
+      border: 2px dashed #94a3b8;
+      border-radius: 12px;
+      padding: 2.5rem;
+      text-align: center;
+      margin-top: 3.5rem;
+    }
+
+    .widget-banner h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .widget-banner p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 0.95rem;
+    }
+
+    /* Footer & Disclosure */
+    footer {
+      background: var(--primary);
+      color: #94a3b8;
+      padding: 3rem 5%;
+      margin-top: 4rem;
+      font-size: 0.875rem;
+    }
+
+    .disclosure {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      color: #cbd5e1;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      .search-box { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">AAM <span>Travel</span></div>
+    <nav>
+      <a href="#destinations">Destinations</a>
+      <a href="#deals">Expedia Deals</a>
+      <a href="#disclosure">Partner Disclosure</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Plan Your Next Getaway With Trusted Deals</h1>
+    <p>Compare stays, flights, and vacation packages powered by our Expedia partner network.</p>
+
+    <!-- Search form passes destination directly to Expedia search (replace affiliate parameters) -->
+    <form class="search-box" action="https://expedia.com" method="GET" target="_blank" rel="noopener">
+      <input type="text" name="destination" placeholder="Where are you going? (e.g., Tokyo, Paris, Cancun)" required />
+      <select name="adults">
+        <option value="2">2 Travelers, 1 Room</option>
+        <option value="1">1 Traveler, 1 Room</option>
+        <option value="4">4 Travelers, 2 Rooms</option>
+      </select>
+      <!-- Replace YOUR_AFFILIATE_ID with your Expedia Partner/Creator tracking ID -->
+      <input type="hidden" name="affcid" value="YOUR_AFFILIATE_ID" />
+      <button type="submit" class="btn-primary">Search Expedia</button>
+    </form>
+  </section>
+
+  <main class="container" id="destinations">
+    <h2 class="section-title">Featured Destination Guides</h2>
+    <p class="section-subtitle">Handpicked stays and curated itineraries with direct booking links.</p>
+
+    <div class="grid">
+      <!-- Destination Card 1 -->
+      <article class="card">
+        <img src="https://unsplash.com" alt="Overwater bungalows in the Maldives" />
+        <div class="card-body">
+          <span class="tag">Island Escape</span>
+          <h3>Maldives Overwater Stays</h3>
+          <p>Explore boutique island resorts, speedboat transfers, and all-inclusive packages.</p>
+          <!-- Replace href with your generated Expedia Partner deep link -->
+          <a href="https://expedia.com?destination=Maldives&affcid=YOUR_AFFILIATE_ID" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
+        </div>
+      </article>
+
+      <!-- Destination Card 2 -->
+      <article class="card">
+        <img src="https://unsplash.com" alt="Tokyo skyline at night" />
+        <div class="card-body">
+          <span class="tag">City Break</span>
+          <h3>Tokyo Boutique Hotels</h3>
+          <p>Stay near Shibuya and Shinjuku transit hubs with top-rated city views and local dining.</p>
+          <a href="https://expedia.com?destination=Tokyo&affcid=YOUR_AFFILIATE_ID" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
+        </div>
+      </article>
+
+      <!-- Destination Card 3 -->
+      <article class="card">
+        <img src="https://unsplash.com" alt="Eiffel Tower in Paris" />
+        <div class="card-body">
+          <span class="tag">European Classic</span>
+          <h3>Paris &amp; Riviera Packages</h3>
+          <p>Bundle flights and central Parisian hotels to save on spring and autumn getaways.</p>
+          <a href="https://expedia.com?destination=Paris&affcid=YOUR_AFFILIATE_ID" target="_blank" rel="noopener sponsored" class="btn-primary">View Stays on Expedia</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Official Expedia Embed Widget Area -->
+    <section class="widget-banner" id="deals">
+      <h3>Expedia Live Deal Widget</h3>
+      <p>Paste your official Expedia Partner Solutions / Creator Program HTML embed snippet inside this container to display live hotel rates and interactive search widgets.</p>
+    </section>
+  </main>
+
+  <footer id="disclosure">
+    <div class="disclosure">
+      <strong>Affiliate Disclosure:</strong> Wanderly Travel participates in the Expedia Affiliate / Creator Program. When you click links or book travel through Expedia on this site, we may earn an affiliate commission at no extra cost to you.
+    </div>
+    <p>&copy; 2026 AAM Travel. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
