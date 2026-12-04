@@ -89,6 +89,19 @@
       color: #fff;
     }
 
+    .logo a {
+  color: #fde047; /* Light yellow (or use var(--accent) to match "Voyages") */
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.logo a:hover {
+  color: #ffffff;
+}
+
+
 /* Desktop Header Layout */
 header {
   display: flex;
@@ -110,7 +123,7 @@ nav {
     flex-direction: column;
     gap: 12px;
     padding: 14px 16px;
-    text-align: center;
+    text-align: Left;
   }
 
   nav {
@@ -303,7 +316,11 @@ nav {
     @media (max-width: 768px) {
       .hero h1 { font-size: 2rem; }
       .search-box { grid-template-columns: 1fr; }
-      nav { display: none; }
+      @media (max-width: 768px) {
+  .hero h1 { font-size: 2rem; }
+  .search-box { grid-template-columns: 1fr; }
+  /* Removed nav { display: none; } so Destinations shows on mobile */
+
     }
   </style>
 </head>
@@ -337,11 +354,12 @@ nav {
       <path d="M 21,63 C 10,87 43,97 93,43 L 105,31 C 108,28 112,31 109,35 L 97,47 C 47,104 4,97 21,63 Z" fill="#FFFFFF" />
     </svg>
     AAM <span>Voyages</span>
+    <a href="tel:8339557853">(833) 955-7853</a>
   </div>
 
   <nav>
     <a href="#destinations">Destinations</a>
-    <a href="tel:8339557853">(833) 955-7853</a>
+  
   </nav>
 </header>
 
